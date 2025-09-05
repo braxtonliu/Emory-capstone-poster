@@ -4,7 +4,6 @@
 **Timeframe:** October 2022 – April 2023  
 **Institution:** Department of Biostatistics and Bioinformatics, Rollins School of Public Health, Emory University  
 
----
 
 ## Project Overview
 
@@ -12,7 +11,6 @@ This project focused on analyzing odor pollution in Pittsburgh using crowdsource
 
 The project integrated **geospatial visualization**, **space-time statistical analysis**, and **interactive dashboards** to better understand odor pollution clusters and their potential public health implications.
 
----
 
 ## Methods
 
@@ -30,7 +28,6 @@ The project integrated **geospatial visualization**, **space-time statistical an
   - Imported SaTScan results into **R** to generate 2D spatial cluster maps.  
   - Utilized the **`rgl`** package to construct 3D space-time visualizations of odor clusters.  
 
----
 
 ## Key Findings
 
@@ -39,13 +36,11 @@ The project integrated **geospatial visualization**, **space-time statistical an
 - The largest detected cluster lasted for **16 days**, highlighting persistent odor issues in specific neighborhoods.  
 - Results confirmed that the **southern region of Pittsburgh** consistently experienced higher odor intensities.  
 
----
 
 ## Poster
 
 ![Poster](capstone_poster.png)
 
----
 
 ## References
 
@@ -57,7 +52,6 @@ The project integrated **geospatial visualization**, **space-time statistical an
 6. [SaTScan Software](https://www.satscan.org/)  
 7. Kulldorff M. Information Management Services, Inc. Software for the spatial and space-time scan statistics.  
 
----
 
 ## Skills & Tools
 
